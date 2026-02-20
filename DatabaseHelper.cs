@@ -50,7 +50,14 @@ namespace maktaba
 
         public static SQLiteConnection GetConnection()
         {
-            return new SQLiteConnection(connectionString);
+            var conn = new SQLiteConnection(connectionString);
+            conn.Open();
+            using (var cmd = new SQLiteCommand("PRAGMA journal_mode=WAL;", conn))
+            {
+                cmd.ExecuteNonQuery();
+            }
+            conn.Close();
+            return conn;
         }
     }
 }

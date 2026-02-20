@@ -1,20 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
+﻿//using System;
+//using System.Collections.Generic;
+//using System.ComponentModel;
+//using System.Data;
+//using System.Drawing;
+//using System.Linq;
+//using System.Text;
+//using System.Threading.Tasks;
+//using System.Windows.Forms;
 
-namespace maktaba
-{
-    public partial class SalesControl : UserControl
-    {
-        public SalesControl()
-        {
-            InitializeComponent();
-        }
-    }
-}
+//namespace maktaba
+//{
+//    public partial class SalesControl : UserControl
+//    {
+//        public SalesControl()
+//        {
+//            InitializeSalesUI();
+//        }
+//    }
+//}

@@ -26,22 +26,20 @@ namespace maktaba
         {
             InitializeComponent();
             SetupMainUI();
+            this.KeyPreview = true;
         }
 
         private void SetupMainUI()
         {
-            // إعدادات الفورم الرئيسية
             this.Text = "نظام إدارة المكتبة الاحترافي";
             this.Size = new Size(1000, 700);
             this.RightToLeft = RightToLeft.Yes;
             this.RightToLeftLayout = true;
 
-            // إنشاء الـ TabControl
             mainTabControl = new TabControl();
             mainTabControl.Dock = DockStyle.Fill;
             mainTabControl.Font = new Font("Segoe UI", 11, FontStyle.Bold);
-
-            // إضافة الصفحات
+            
             TabPage tabStore = new TabPage("المخزن وتوريد البضاعة");
             TabPage tabSales = new TabPage("شاشة البيع والفواتير");
             TabPage tabReports = new TabPage("تقارير اليومية");
@@ -54,7 +52,10 @@ namespace maktaba
             salesUI.Dock = DockStyle.Fill;
             tabSales.Controls.Add(salesUI);
 
-            // إضافة الصفحات للـ Control الرئيسي
+            ReportsControl reportsUI = new ReportsControl();
+            reportsUI.Dock = DockStyle.Fill;
+            tabReports.Controls.Add(reportsUI);
+
             mainTabControl.TabPages.Add(tabStore);
             mainTabControl.TabPages.Add(tabSales);
             mainTabControl.TabPages.Add(tabReports);
