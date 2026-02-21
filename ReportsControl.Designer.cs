@@ -120,5 +120,10 @@ namespace maktaba
                 }
             }
         }
+
+        private void InitializeComponent()
+        {
+
+        }
     }
 }
